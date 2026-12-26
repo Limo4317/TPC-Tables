@@ -116,5 +116,5 @@
   "ui.the_target_column_must_not_be_a_source_column": "La destinazione non può essere una sorgente.",
   "ui.the_selected_columns_are_empty_in_these_rows": "Le colonne sono vuote in queste righe.",
   "ui.empty": "vuoto",
-  "ui.auto_width": "Allarga colonne automaticamente"
+  "ui.auto_width": "Adatta larghezza/altezza"
 }

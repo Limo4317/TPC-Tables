@@ -116,5 +116,5 @@
   "ui.the_target_column_must_not_be_a_source_column": "Die Zielspalte darf keine Quellspalte sein.",
   "ui.the_selected_columns_are_empty_in_these_rows": "In diesem Zeilenbereich sind die gewählten Spalten leer.",
   "ui.empty": "leer",
-  "ui.auto_width": "Spalten automatisch verbreitern"
+  "ui.auto_width": "Breite/Höhe automatisch anpassen"
 }

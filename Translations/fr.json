@@ -116,5 +116,5 @@
   "ui.the_target_column_must_not_be_a_source_column": "La colonne cible ne peut pas être une source.",
   "ui.the_selected_columns_are_empty_in_these_rows": "Les colonnes sont vides sur ces lignes.",
   "ui.empty": "vide",
-  "ui.auto_width": "Élargir les colonnes automatiquement"
+  "ui.auto_width": "Ajuster largeur/hauteur"
 }

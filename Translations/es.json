@@ -116,5 +116,5 @@
   "ui.the_target_column_must_not_be_a_source_column": "La columna destino no puede ser origen.",
   "ui.the_selected_columns_are_empty_in_these_rows": "Las columnas están vacías en estas filas.",
   "ui.empty": "vacío",
-  "ui.auto_width": "Ensanchar columnas automáticamente"
+  "ui.auto_width": "Ajustar ancho/alto automáticamente"
 }
