@@ -240,5 +240,11 @@
   "ui.budget": "Haushaltsbuch",
   "ui.timetable": "Stundenplan",
   "ui.task_list": "Aufgabenliste",
-  "ui.contains": "enthält"
+  "ui.contains": "enthält",
+  "ui.show_all": "Alle anzeigen",
+  "ui.version_history": "Versionsverlauf",
+  "ui.no_versions_yet": "Noch keine Versionen.",
+  "ui.folder": "Ordner",
+  "ui.change_shortcuts": "Tastenkürzel ändern",
+  "ui.alt_letter": "Alt + Buchstabe"
 }

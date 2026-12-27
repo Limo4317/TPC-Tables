@@ -240,5 +240,11 @@
   "ui.budget": "Budget",
   "ui.timetable": "Emploi du temps",
   "ui.task_list": "Liste de tâches",
-  "ui.contains": "contient"
+  "ui.contains": "contient",
+  "ui.show_all": "Tout afficher",
+  "ui.version_history": "Historique des versions",
+  "ui.no_versions_yet": "Aucune version.",
+  "ui.folder": "Dossier",
+  "ui.change_shortcuts": "Modifier les raccourcis",
+  "ui.alt_letter": "Alt + lettre"
 }

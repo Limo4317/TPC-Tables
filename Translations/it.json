@@ -240,5 +240,11 @@
   "ui.budget": "Bilancio",
   "ui.timetable": "Orario",
   "ui.task_list": "Elenco attività",
-  "ui.contains": "contiene"
+  "ui.contains": "contiene",
+  "ui.show_all": "Mostra tutto",
+  "ui.version_history": "Cronologia versioni",
+  "ui.no_versions_yet": "Ancora nessuna versione.",
+  "ui.folder": "Cartella",
+  "ui.change_shortcuts": "Cambia scorciatoie",
+  "ui.alt_letter": "Alt + lettera"
 }
