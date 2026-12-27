@@ -261,5 +261,19 @@
   "ui.stars": "Étoiles",
   "ui.toggle_progress_bar": "Barre de progression",
   "ui.random_number_between": "Nombre aléatoire entre",
-  "ui.days_between_two_dates": "Jours entre deux dates"
+  "ui.days_between_two_dates": "Jours entre deux dates",
+  "ui.colour_scale": "Échelle de couleurs",
+  "ui.subtotals": "Sous-totaux",
+  "ui.compare_sheets": "Comparer les feuilles",
+  "ui.differences": "Différences",
+  "ui.qr_code": "Code QR",
+  "ui.clipboard_history": "Historique du presse-papiers",
+  "ui.quick_tour": "Visite rapide",
+  "ui.group_column": "Colonne de groupe",
+  "ui.value_column": "Colonne de valeurs",
+  "ui.mini_chart": "Mini graphique",
+  "ui.next": "Suivant",
+  "ui.type_into_a_cell_formulas_start_with": "Saisissez dans une cellule. Les formules commencent par =.",
+  "ui.right_click_for_more_functions": "Clic droit pour plus de fonctions.",
+  "ui.ctrl_k_searches_commands": "Ctrl+K cherche les commandes."
 }
