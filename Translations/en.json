@@ -246,5 +246,20 @@
   "ui.no_versions_yet": "No versions yet.",
   "ui.folder": "Folder",
   "ui.change_shortcuts": "Change shortcuts",
-  "ui.alt_letter": "Alt + letter"
+  "ui.alt_letter": "Alt + letter",
+  "ui.connect_file_folder": "Connect file folder",
+  "ui.disconnect_folder": "Disconnect folder",
+  "ui.grant_folder_access_again": "Grant folder access again",
+  "ui.brave_set_brave_flags_file_system_access": "Brave: set brave://flags/#file-system-access-api to “Enabled” and relaunch.",
+  "ui.this_browser_does_not_support_folder_acc": "This browser does not support folder access.",
+  "ui.saved": "Saved",
+  "ui.writing_to_the_folder_failed": "Writing to the folder failed.",
+  "ui.browser_storage_used": "Browser storage used",
+  "ui.focus_mode": "Focus mode",
+  "ui.lock_unlock": "Lock / unlock",
+  "ui.table_is_locked": "Table is locked.",
+  "ui.stars": "Stars",
+  "ui.toggle_progress_bar": "Toggle progress bar",
+  "ui.random_number_between": "Random number between",
+  "ui.days_between_two_dates": "Days between two dates"
 }
