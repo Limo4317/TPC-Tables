@@ -194,5 +194,11 @@
   "ui.text_length": "Text length",
   "ui.upper_case": "Upper case",
   "ui.lower_case": "Lower case",
-  "ui.today_s_date": "Today’s date"
+  "ui.today_s_date": "Today’s date",
+  "ui.merge_unmerge_cells": "Merge/unmerge cells",
+  "ui.discard_all_but_the_top_left_content": "Discard all but the top-left content?",
+  "ui.unmerge_cells_first": "Unmerge cells first.",
+  "ui.date": "Date",
+  "ui.time": "Time",
+  "ui.date_time": "Date + time"
 }

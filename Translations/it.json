@@ -194,5 +194,11 @@
   "ui.text_length": "Lunghezza",
   "ui.upper_case": "Maiuscole",
   "ui.lower_case": "Minuscole",
-  "ui.today_s_date": "Data di oggi"
+  "ui.today_s_date": "Data di oggi",
+  "ui.merge_unmerge_cells": "Unisci/dividi celle",
+  "ui.discard_all_but_the_top_left_content": "Eliminare tutto tranne in alto a sinistra?",
+  "ui.unmerge_cells_first": "Dividi prima le celle.",
+  "ui.date": "Data",
+  "ui.time": "Ora",
+  "ui.date_time": "Data + ora"
 }

@@ -194,5 +194,11 @@
   "ui.text_length": "Longueur",
   "ui.upper_case": "Majuscules",
   "ui.lower_case": "Minuscules",
-  "ui.today_s_date": "Date du jour"
+  "ui.today_s_date": "Date du jour",
+  "ui.merge_unmerge_cells": "Fusionner/défusionner",
+  "ui.discard_all_but_the_top_left_content": "Ne garder que le coin supérieur gauche ?",
+  "ui.unmerge_cells_first": "Défusionnez d’abord les cellules.",
+  "ui.date": "Date",
+  "ui.time": "Heure",
+  "ui.date_time": "Date + heure"
 }

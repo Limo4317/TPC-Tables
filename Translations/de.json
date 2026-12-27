@@ -194,5 +194,11 @@
   "ui.text_length": "Textlänge",
   "ui.upper_case": "Großbuchstaben",
   "ui.lower_case": "Kleinbuchstaben",
-  "ui.today_s_date": "Heutiges Datum"
+  "ui.today_s_date": "Heutiges Datum",
+  "ui.merge_unmerge_cells": "Zellen verbinden/trennen",
+  "ui.discard_all_but_the_top_left_content": "Inhalte außer oben links verwerfen?",
+  "ui.unmerge_cells_first": "Bitte zuerst verbundene Zellen trennen.",
+  "ui.date": "Datum",
+  "ui.time": "Uhrzeit",
+  "ui.date_time": "Datum + Zeit"
 }
