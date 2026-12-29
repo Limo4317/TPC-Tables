@@ -275,5 +275,13 @@
   "ui.next": "Avanti",
   "ui.type_into_a_cell_formulas_start_with": "Scrivi in una cella. Le formule iniziano con =.",
   "ui.right_click_for_more_functions": "Clic destro per altre funzioni.",
-  "ui.ctrl_k_searches_commands": "Ctrl+K cerca i comandi."
+  "ui.ctrl_k_searches_commands": "Ctrl+K cerca i comandi.",
+  "ui.tab_home": "Home",
+  "ui.tab_cells": "Celle",
+  "ui.tab_data": "Dati",
+  "ui.tab_file": "File",
+  "ui.delete_forever": "Elimina definitivamente",
+  "ui.labels_in_the_menu": "Etichette nel menu",
+  "ui.performance_mode_fewer_effects": "Modalità prestazioni",
+  "ui.this_android_browser_offers_no_folder_ac": "Questo browser Android non supporta le cartelle. Le tabelle restano nel browser."
 }

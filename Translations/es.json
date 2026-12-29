@@ -275,5 +275,13 @@
   "ui.next": "Siguiente",
   "ui.type_into_a_cell_formulas_start_with": "Escribe en una celda. Las fórmulas empiezan con =.",
   "ui.right_click_for_more_functions": "Clic derecho para más funciones.",
-  "ui.ctrl_k_searches_commands": "Ctrl+K busca comandos."
+  "ui.ctrl_k_searches_commands": "Ctrl+K busca comandos.",
+  "ui.tab_home": "Inicio",
+  "ui.tab_cells": "Celdas",
+  "ui.tab_data": "Datos",
+  "ui.tab_file": "Archivo",
+  "ui.delete_forever": "Eliminar definitivamente",
+  "ui.labels_in_the_menu": "Etiquetas en el menú",
+  "ui.performance_mode_fewer_effects": "Modo rendimiento",
+  "ui.this_android_browser_offers_no_folder_ac": "Este navegador Android no permite acceder a carpetas. Las tablas quedan en el navegador."
 }

@@ -275,5 +275,13 @@
   "ui.next": "Next",
   "ui.type_into_a_cell_formulas_start_with": "Type into a cell. Formulas start with =.",
   "ui.right_click_for_more_functions": "Right-click for more functions.",
-  "ui.ctrl_k_searches_commands": "Ctrl+K searches commands."
+  "ui.ctrl_k_searches_commands": "Ctrl+K searches commands.",
+  "ui.tab_home": "Home",
+  "ui.tab_cells": "Cells",
+  "ui.tab_data": "Data",
+  "ui.tab_file": "File",
+  "ui.delete_forever": "Delete permanently",
+  "ui.labels_in_the_menu": "Labels in the menu",
+  "ui.performance_mode_fewer_effects": "Performance mode (fewer effects)",
+  "ui.this_android_browser_offers_no_folder_ac": "This Android browser offers no folder access. Tables stay in the browser."
 }

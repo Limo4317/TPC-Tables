@@ -209,8 +209,8 @@
   "ui.separate_values_with_commas": "Valeurs séparées par des virgules",
   "ui.column_statistics": "Statistiques de colonne",
   "ui.filter_by_this_value": "Filtrer par cette valeur",
-  "ui.move_left": "Vers la gauche",
-  "ui.move_right": "Vers la droite",
+  "ui.move_left": "Déplacer à gauche",
+  "ui.move_right": "Déplacer à droite",
   "ui.distinct": "Distinctes",
   "ui.division_by_zero": "Division par zéro",
   "ui.wrong_value_type_e_g_text_not_number": "Mauvais type, p. ex. texte",
@@ -275,5 +275,13 @@
   "ui.next": "Suivant",
   "ui.type_into_a_cell_formulas_start_with": "Saisissez dans une cellule. Les formules commencent par =.",
   "ui.right_click_for_more_functions": "Clic droit pour plus de fonctions.",
-  "ui.ctrl_k_searches_commands": "Ctrl+K cherche les commandes."
+  "ui.ctrl_k_searches_commands": "Ctrl+K cherche les commandes.",
+  "ui.tab_home": "Accueil",
+  "ui.tab_cells": "Cellules",
+  "ui.tab_data": "Données",
+  "ui.tab_file": "Fichier",
+  "ui.delete_forever": "Supprimer définitivement",
+  "ui.labels_in_the_menu": "Libellés dans le menu",
+  "ui.performance_mode_fewer_effects": "Mode performance",
+  "ui.this_android_browser_offers_no_folder_ac": "Ce navigateur Android ne permet pas l’accès aux dossiers. Les tableaux restent dans le navigateur."
 }

@@ -209,8 +209,8 @@
   "ui.separate_values_with_commas": "Werte mit Komma trennen",
   "ui.column_statistics": "Spaltenstatistik",
   "ui.filter_by_this_value": "Nach diesem Wert filtern",
-  "ui.move_left": "Nach links",
-  "ui.move_right": "Nach rechts schieben",
+  "ui.move_left": "Nach links verschieben",
+  "ui.move_right": "Nach rechts verschieben",
   "ui.distinct": "Verschiedene",
   "ui.division_by_zero": "Teilen durch null",
   "ui.wrong_value_type_e_g_text_not_number": "Falscher Werttyp, z. B. Text statt Zahl",
@@ -275,5 +275,13 @@
   "ui.next": "Weiter",
   "ui.type_into_a_cell_formulas_start_with": "Tippe in eine Zelle. Formeln beginnen mit =.",
   "ui.right_click_for_more_functions": "Rechtsklick öffnet weitere Funktionen.",
-  "ui.ctrl_k_searches_commands": "Strg+K sucht jeden wichtigen Befehl."
+  "ui.ctrl_k_searches_commands": "Strg+K sucht jeden wichtigen Befehl.",
+  "ui.tab_home": "Start",
+  "ui.tab_cells": "Zellen",
+  "ui.tab_data": "Daten",
+  "ui.tab_file": "Datei",
+  "ui.delete_forever": "Endgültig löschen",
+  "ui.labels_in_the_menu": "Beschriftungen im Menü",
+  "ui.performance_mode_fewer_effects": "Leistungsmodus (weniger Effekte)",
+  "ui.this_android_browser_offers_no_folder_ac": "Dieser Android-Browser bietet keinen Ordnerzugriff. Die Tabellen bleiben im Browser."
 }
