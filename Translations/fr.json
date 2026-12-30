@@ -301,5 +301,7 @@
   "ui.no_numbers": "Aucun nombre dans la plage.",
   "ui.rows_field": "Lignes",
   "ui.cols_field": "Colonnes (facultatif)",
-  "ui.no_pivot": "Cette feuille n’est pas un tableau croisé."
+  "ui.no_pivot": "Cette feuille n’est pas un tableau croisé.",
+  "ui.dec_less": "Décimale −",
+  "ui.dec_more": "Décimale +"
 }

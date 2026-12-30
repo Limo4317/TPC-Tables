@@ -301,5 +301,7 @@
   "ui.no_numbers": "No hay números en el rango.",
   "ui.rows_field": "Filas",
   "ui.cols_field": "Columnas (opcional)",
-  "ui.no_pivot": "Esta hoja no es una tabla dinámica."
+  "ui.no_pivot": "Esta hoja no es una tabla dinámica.",
+  "ui.dec_less": "Decimal −",
+  "ui.dec_more": "Decimal +"
 }

@@ -301,5 +301,7 @@
   "ui.no_numbers": "Keine Zahlen im Bereich gefunden.",
   "ui.rows_field": "Zeilen",
   "ui.cols_field": "Spalten (optional)",
-  "ui.no_pivot": "Dieses Blatt ist keine Pivot-Tabelle."
+  "ui.no_pivot": "Dieses Blatt ist keine Pivot-Tabelle.",
+  "ui.dec_less": "Stelle −",
+  "ui.dec_more": "Stelle +"
 }

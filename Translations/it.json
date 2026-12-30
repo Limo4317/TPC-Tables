@@ -301,5 +301,7 @@
   "ui.no_numbers": "Nessun numero nell’intervallo.",
   "ui.rows_field": "Righe",
   "ui.cols_field": "Colonne (facoltativo)",
-  "ui.no_pivot": "Questo foglio non è una tabella pivot."
+  "ui.no_pivot": "Questo foglio non è una tabella pivot.",
+  "ui.dec_less": "Decimale −",
+  "ui.dec_more": "Decimale +"
 }

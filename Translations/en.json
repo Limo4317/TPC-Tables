@@ -301,5 +301,7 @@
   "ui.no_numbers": "No numbers found in the range.",
   "ui.rows_field": "Rows",
   "ui.cols_field": "Columns (optional)",
-  "ui.no_pivot": "This sheet is not a pivot table."
+  "ui.no_pivot": "This sheet is not a pivot table.",
+  "ui.dec_less": "Decimal −",
+  "ui.dec_more": "Decimal +"
 }
