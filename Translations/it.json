@@ -303,5 +303,22 @@
   "ui.cols_field": "Colonne (facoltativo)",
   "ui.no_pivot": "Questo foglio non è una tabella pivot.",
   "ui.dec_less": "Decimale −",
-  "ui.dec_more": "Decimale +"
+  "ui.dec_more": "Decimale +",
+  "ui.move_cells": "Sposta celle",
+  "ui.tap_target": "Tocca la cella di destinazione.",
+  "ui.overwrite": "Sovrascrivere le celle?",
+  "ui.number_rows": "Numera righe",
+  "ui.landscape": "Orizzontale",
+  "ui.portrait": "Verticale",
+  "ui.scale": "Scala",
+  "ui.margin": "Margine",
+  "ui.gridlines": "Stampa griglia",
+  "ui.headers": "Stampa intestazioni",
+  "ui.print_title": "Stampa titolo",
+  "ui.save_tpl": "Salva come modello",
+  "ui.del_tpl": "Elimina modello proprio",
+  "ui.no_tpl_enc": "Le tabelle protette non possono diventare modelli.",
+  "ui.autobackup": "Backup giornaliero nella cartella",
+  "ui.search_all": "Cerca in tutte le tabelle",
+  "ui.close": "Chiudi"
 }

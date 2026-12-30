@@ -303,5 +303,22 @@
   "ui.cols_field": "Columns (optional)",
   "ui.no_pivot": "This sheet is not a pivot table.",
   "ui.dec_less": "Decimal −",
-  "ui.dec_more": "Decimal +"
+  "ui.dec_more": "Decimal +",
+  "ui.move_cells": "Move cells",
+  "ui.tap_target": "Tap the target cell.",
+  "ui.overwrite": "Overwrite target cells?",
+  "ui.number_rows": "Number rows",
+  "ui.landscape": "Landscape",
+  "ui.portrait": "Portrait",
+  "ui.scale": "Scale",
+  "ui.margin": "Margin",
+  "ui.gridlines": "Print gridlines",
+  "ui.headers": "Print headings",
+  "ui.print_title": "Print title",
+  "ui.save_tpl": "Save as template",
+  "ui.del_tpl": "Delete own template",
+  "ui.no_tpl_enc": "Protected tables cannot be saved as templates.",
+  "ui.autobackup": "Daily auto backup to folder",
+  "ui.search_all": "Search all tables",
+  "ui.close": "Close"
 }

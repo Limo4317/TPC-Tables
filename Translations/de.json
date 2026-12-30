@@ -303,5 +303,22 @@
   "ui.cols_field": "Spalten (optional)",
   "ui.no_pivot": "Dieses Blatt ist keine Pivot-Tabelle.",
   "ui.dec_less": "Stelle −",
-  "ui.dec_more": "Stelle +"
+  "ui.dec_more": "Stelle +",
+  "ui.move_cells": "Zellen verschieben",
+  "ui.tap_target": "Tippe auf die Zielzelle.",
+  "ui.overwrite": "Zielzellen überschreiben?",
+  "ui.number_rows": "Zeilen nummerieren",
+  "ui.landscape": "Querformat",
+  "ui.portrait": "Hochformat",
+  "ui.scale": "Skalierung",
+  "ui.margin": "Seitenrand",
+  "ui.gridlines": "Gitterlinien drucken",
+  "ui.headers": "Spalten-/Zeilenköpfe drucken",
+  "ui.print_title": "Titel drucken",
+  "ui.save_tpl": "Als Vorlage speichern",
+  "ui.del_tpl": "Eigene Vorlage löschen",
+  "ui.no_tpl_enc": "Geschützte Tabellen können nicht als Vorlage gespeichert werden.",
+  "ui.autobackup": "Tägliches Auto-Backup in den Ordner",
+  "ui.search_all": "In allen Tabellen suchen",
+  "ui.close": "Schließen"
 }
